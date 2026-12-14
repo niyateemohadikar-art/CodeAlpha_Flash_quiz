@@ -1,0 +1,33 @@
+{
+  "name": "flashcard-quiz-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "LuminaCards — Interactive Flashcard & Quiz Learning Platform built with React, Vite, Tailwind CSS, and Supabase.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "lucide-react": "^0.475.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.2.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.20.0",
+    "@tailwindcss/vite": "^4.0.6",
+    "@vitejs/plugin-react": "^4.3.4",
+    "eslint": "^9.20.0",
+    "eslint-plugin-react-hooks": "^5.1.0",
+    "eslint-plugin-react-refresh": "^0.4.19",
+    "tailwindcss": "^4.0.6",
+    "vite": "^6.1.0"
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@^4.71.0"
+  }
+}
